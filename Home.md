@@ -17,15 +17,7 @@ PayPal donations: [here](https://www.paypal.com/donate?business=valentingabrielr
 
 Some features may not be available on Windows 10.
 
-## How to?
-
-1. Download the latest version of the [setup program](https://github.com/valinet/ExplorerPatcher/releases/latest/download/ep_setup.exe).
-2. Run the installer. It will automatically prompt for elevation, after which it will install the necessary files.
-3. When done, you will be greeted with the familiar Windows 10 taskbar. To customize the options offered by the program, right click the taskbar and choose "Properties".
-
-That's it. It's that simple.
-
-## What next?
+## What next after installing?
 
 * Consult the [wiki](https://github.com/valinet/ExplorerPatcher/wiki) - this is highly recommended. There you will find information about more advanced tasks, modes of operation and features offered by this patcher.
 * Get familiar with most of the features offered by this patcher [here](https://github.com/valinet/ExplorerPatcher/wiki/All-features).
@@ -38,17 +30,6 @@ That's it. It's that simple.
 ## Known issues
 
 Items marked with "bug" that are still "Open" represent known issues. Active work is undergone regarding an item if it is additionally marked with "investigating". Help is especially required for items marked with "help wanted". Consult the list in [Issues](https://github.com/valinet/ExplorerPatcher/issues).
-
-## Uninstalling
-
-* Use "Programs and Features" in Control Panel, or "Apps and features" in the Settings app or
-* Run `ep_setup.exe /uninstall` or
-* Rename `ep_setup.exe` to `ep_uninstall.exe` and run that.
-
-## Updating
-
-* The program features built-in updates: go to "Properties" - "Updates" to configure, check for and install the latest updates. Learn more [here](https://github.com/valinet/ExplorerPatcher/wiki/Configure-updates).
-* Download the latest version's setup file and simply run it.
 
 ## More information
 
