@@ -1,4 +1,4 @@
-ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly based on the code in Windows 11 22H2, making the system tray available for use in 25921+ (Windows 11 24H2) along with other perks.
+ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly based on the code present in Windows 11 22H2, making the system tray available for use in 25921+ (Windows 11 24H2) along with other perks.
 
 ## Supported Windows versions
 
@@ -21,7 +21,7 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
 * **Please DO NOT use the reimplemented taskbar on WORK machines.**
   * **This is only intended for PERSONAL machines. If you are using this on a non-PERSONAL machine, you are doing so at your own risk.**
   * **We will NOT be responsible for any damages caused.**
-* In order for the reimplemented taskbar to work, symbols need to be successfully downloaded.
+* In order for the reimplemented taskbar to work, [symbols](../Symbols) need to be successfully downloaded.
   * This means on new builds, the reimplemented taskbar will not work until the symbols are available for the said build.
   * This can take up to a few days.
   * A mechanism to automatically find the required stuff without symbols will be added in the future.
