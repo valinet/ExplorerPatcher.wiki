@@ -19,7 +19,7 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
 ## ⚠️ Warning - Read thoroughly before using
 
 * **Please DO NOT use the reimplemented taskbar on WORK machines. Also DO NOT use on machines with mission-critical purposes.**
-  * **This is only intended for PERSONAL machines. If you are using this on a non-PERSONAL machine, you are doing so at your own risk.**
+  * **This is only intended for PERSONAL machines where program errors are tolerable. If you are using this on a non-PERSONAL machine, you are doing so at your own risk.**
   * **We will NOT be responsible for any damages caused.**
 * In order for the reimplemented taskbar to work, [symbols](https://github.com/valinet/ExplorerPatcher/wiki/Symbols) need to be successfully downloaded.
   * This means on new builds, the reimplemented taskbar will not work until the symbols are available for the said build.
