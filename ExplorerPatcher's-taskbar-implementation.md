@@ -26,7 +26,6 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
   * This can take up to a few days.
   * A mechanism to automatically find the required stuff without symbols will be added in the future.
 * Being a reimplementation, this does not cover all features of the original taskbar. Some missing features are:
-  * Toast notifications for tray icons
   * Non-English languages
   * Assigned Access
 * Due to tight integration with `explorer.exe`, a Windows update can break the reimplemented taskbar until a fix is released.
