@@ -6,8 +6,10 @@ Simply run the `ep_setup.exe` file. After granting it permission to elevate, Fil
 
 ## How to uninstall?
 
-There are currently 4 ways of doing this:
+There are currently 5 ways of doing this:
 
+* Open ExplorerPatcher properties window, click "Uninstall", and click "Uninstall ExplorerPatcher".
+  * You can open the ExplorerPatcher properties window by right clicking the taskbar and selecting "Properties", or by looking for "Properties (ExplorerPatcher)" in Start > All Apps where Properties is in your Windows display language.
 * Identify "ExplorerPatcher" in Settings > Apps > Apps & features. Click the "three dots" button, and then click "Uninstall" and confirm the prompts.
 * Identify "ExplorerPatcher" in Control Panel > Programs and Features. With it highlighted, click "Uninstall" and confirm the prompts.
 * Run `ep_setup.exe /uninstall`.
