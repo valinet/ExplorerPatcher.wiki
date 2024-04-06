@@ -18,7 +18,7 @@ Enables the new Windows 11 taskbar. It currently lacks support for showing label
 >
 > Windows 11 taskbar
 
-ExplorerPatcher enahnces it by providing an enhanced context menu that displays proper options, as the legacy taskbar did, including Task Manager:
+ExplorerPatcher enhances it by providing an enhanced context menu that displays proper options, as the legacy taskbar did, including Task Manager:
 
 > ![image](https://user-images.githubusercontent.com/6503598/150659209-de8d3943-785a-4f5b-95d8-792347658ce6.png)
 
