@@ -45,10 +45,10 @@ We thank you for your understanding.
 ### Help! My screen is black!
   
 We are sorry that our taskbar or ExplorerPatcher is malfunctioning on your Windows installation. To recover your system back to a working state, please follow these steps:
-* Open Task Manager by pressing Ctrl+Shift+Esc
-* Select "Run new task" at the top bar (on the new Task Manager) or "File" > "Run new task" (on the old Task Manager)
-* Enter `explorer.exe`
-* While holding Ctrl+Alt+Shift, press Enter
+* Open Task Manager by pressing Ctrl+Shift+Esc.
+* Select "Run new task" at the top bar (on the new Task Manager) or "File" > "Run new task" (on the old Task Manager).
+* Enter `explorer.exe`.
+* While holding Ctrl+Alt+Shift, press Enter and keep holding Ctrl+Alt+Shift until you see the taskbar.
   
 This will start explorer.exe without ExplorerPatcher doing its job, allowing you to take necessary actions such as reverting the Taskbar style to the default one or uninstalling ExplorerPatcher.
 
