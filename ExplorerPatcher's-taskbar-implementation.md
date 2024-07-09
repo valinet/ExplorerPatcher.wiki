@@ -1,5 +1,12 @@
 ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly based on the code present in Windows 11 22H2, making the system tray available for use in 25921+ (Windows 11 24H2) along with other perks.
 
+## Perks
+* Snap Groups (respects your settings)
+* Virtual Desktop Switcher (always on when the taskbar is docked to the bottom)
+* Windows 11 Start, Search, and Task View animated icons (change Start button style to Windows 11)
+* Windows 11 21H2-early 22H2 style for the tray overflow
+* End Task
+
 ## Supported Windows versions
 
 * Windows 11 22H2 and 23H2 Release, Release Preview, and Beta (22621, 22631, 22635)
