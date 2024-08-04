@@ -10,7 +10,8 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
 ## Supported Windows versions
 
 * Windows 11 22H2 and 23H2 Release, Release Preview, and Beta (22621, 22631, 22635)
-* ~~Windows 11 Dev (Pre-reboot 25115-25309 and post-reboot 23403+)~~ We don't offer DLLs for this build range.
+* Windows 11 22H2 and 23H2 Dev (~~Pre-reboot 25115-25309~~ and post-reboot 23403+)
+  * We don't offer DLLs for the pre-reboot builds.
 * Windows 11 24H2/Canary (25314+)
 
 ## Confirmed compatible tweak software
