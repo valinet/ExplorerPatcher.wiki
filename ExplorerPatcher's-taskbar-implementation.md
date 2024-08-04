@@ -13,6 +13,7 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
 * Windows 11 22H2 and 23H2 Dev (~~Pre-reboot 25115-25309~~ and post-reboot 23403+)
   * We don't offer DLLs for the pre-reboot builds.
 * Windows 11 24H2/Canary (25314+)
+  * We only offer DLLs for 25921+.
 
 ## Confirmed compatible tweak software
 
