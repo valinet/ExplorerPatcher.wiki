@@ -1,4 +1,4 @@
-ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly based on the code present in Windows 11 22H2, making the full Windows 10 taskbar on Windows 11 experience available for use in 25921+ (Windows 11 24H2) along with other perks.
+ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly based on the code present in Windows 11 22H2, making the full Windows 10 taskbar on Windows 11 experience available in 25921+ (Windows 11 24H2) along with other perks.
 
 ## Perks
 * Snap Groups (respects your settings)
