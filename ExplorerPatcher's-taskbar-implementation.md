@@ -7,6 +7,11 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
 * Windows 11 21H2-early 22H2 style for the tray overflow
 * End Task
 
+Coming in the future:
+
+* Windows 7/8 Taskbar style
+* Windows 7 Start menu
+
 ## Supported Windows versions
 
 * Windows 11 22H2 and 23H2 Release, Release Preview, and Beta (22621, 22631, 22635)
@@ -20,10 +25,31 @@ ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly 
 * [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
 * [T-Clock Redux](https://github.com/White-Tiger/T-Clock)
 * [TaskbarX](https://github.com/ChrisAnd1998/TaskbarX)
+* Some [Windhawk](https://windhawk.net/) mods - see below
 
 ## Incompatible tweak software
 
 * [7+ Taskbar Tweaker](https://github.com/m417z/7-Taskbar-Tweaker)
+
+## Windhawk mods support
+
+### Compatible
+
+* [Taskbar Volume Control](https://windhawk.net/mods/taskbar-volume-control)
+* [Disable grouping on the taskbar](https://windhawk.net/mods/taskbar-grouping)
+* [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click)
+* [Taskbar Scroll Actions](https://windhawk.net/mods/taskbar-scroll-actions)
+* [Taskbar classic context menu](https://windhawk.net/mods/taskbar-classic-menu)
+
+### Planned to be made compatible
+
+* ~~[Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)~~
+* ~~[Taskbar Thumbnail Reorder](https://windhawk.net/mods/taskbar-thumbnail-reorder)~~
+* ~~[Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)~~
+* ~~[Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)~~
+* ~~[Disable Taskbar Thumbnails](https://windhawk.net/mods/taskbar-thumbnails)~~
+
+Mods not listed above may not be compatible with ExplorerPatcher's taskbar implementation.
 
 ## Languages
 English (United States), Chinese (Traditional), Japanese, Russian, Spanish (Mexico)
@@ -65,9 +91,7 @@ If possible, please report your issue with complete details (OS version, tweak s
 
 ### Why is 7+ Taskbar Tweaker not compatible with this?
 
-7+ Taskbar Tweaker taps directly into the memory and code of the Windows 10 taskbar that resides in explorer.exe, not in any other place. To get 7+ Taskbar Tweaker features to work on ExplorerPatcher's taskbar, the only way is for us to incorporate its code directly in ExplorerPatcher's taskbar code.
-
-We have plans to do this, but for now we cannot give an ETA.
+7+ Taskbar Tweaker taps directly into the memory and code of the Windows 10 taskbar that resides in explorer.exe, not in any other place. 7+ Taskbar Tweaker needs to be updated to support this, however, the author of this program has decided to migrate its tweaks into [Windhawk](https://windhawk.net/) mods. Please use Windhawk and install the relevant supported mods (listed above) to achieve your desired tweaks.
 
 ### Where can I find the source code for this?
 
@@ -75,4 +99,4 @@ Due to legal reasons, unfortunately we cannot put the source code for ExplorerPa
 
 ### Any .pdb files for ExplorerPatcher's taskbar DLLs?
 
-Not at the moment, but we plan to release .pdb files without types for the taskbar DLLs in [here](https://github.com/ExplorerPatcher/ep_taskbar_releases/releases).
+[Here](https://github.com/ExplorerPatcher/ep_taskbar_releases/releases).
