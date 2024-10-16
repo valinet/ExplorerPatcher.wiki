@@ -99,4 +99,4 @@ Due to legal reasons, unfortunately we cannot put the source code for ExplorerPa
 
 ### Any .pdb files for ExplorerPatcher's taskbar DLLs?
 
-[Here](https://github.com/ExplorerPatcher/ep_taskbar_releases/releases).
+[Here](https://github.com/ExplorerPatcher/ep_taskbar_releases/releases/latest).
