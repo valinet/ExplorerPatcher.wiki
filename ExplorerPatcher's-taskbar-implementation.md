@@ -40,13 +40,13 @@ Coming in the future:
 * [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click)
 * [Taskbar Scroll Actions](https://windhawk.net/mods/taskbar-scroll-actions)
 * [Taskbar classic context menu](https://windhawk.net/mods/taskbar-classic-menu)
+* [Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)
 
 ### Planned to be made compatible
 
 * ~~[Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)~~
 * ~~[Taskbar Thumbnail Reorder](https://windhawk.net/mods/taskbar-thumbnail-reorder)~~
 * ~~[Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)~~
-* ~~[Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)~~
 * ~~[Disable Taskbar Thumbnails](https://windhawk.net/mods/taskbar-thumbnails)~~
 
 Mods not listed above may not be compatible with ExplorerPatcher's taskbar implementation.
