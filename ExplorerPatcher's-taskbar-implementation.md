@@ -55,7 +55,7 @@ Coming in the future:
       <td align=center>❌ Not supported</td>
     </tr>
     <tr>
-      <td rowspan=2>22H2</td>
+      <td rowspan=3>22H2</td>
       <td>&lt; 22621.1343</td>
       <td>Release<br>Release Preview<br>Beta</td>
       <td align=center>❌ Not supported</td>
@@ -66,17 +66,17 @@ Coming in the future:
       <td rowspan=4 align=center>✅ ep_taskbar.2.dll</td>
     </tr>
     <tr>
-      <td rowspan=3>23H2</td>
+      <td>23403-23620</td>
+      <td>Dev</td>
+    </tr>
+    <tr>
+      <td rowspan=2>23H2</td>
       <td>22631</td>
       <td>Release<br>Release Preview</td>
     </tr>
     <tr>
       <td>22635</td>
       <td>Beta</td>
-    </tr>
-    <tr>
-      <td>23403-23620</td>
-      <td>Dev</td>
     </tr>
     <tr>
       <td rowspan=3></td>
