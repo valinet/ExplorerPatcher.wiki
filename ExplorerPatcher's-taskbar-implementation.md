@@ -1,4 +1,4 @@
-ExplorerPatcher offers a custom implementation of the Windows 10 taskbar mostly based on the code present in Windows 11 22H2, making the full Windows 10 taskbar on Windows 11 experience available in 25921+ (Windows 11 24H2) along with other perks.
+**ExplorerPatcher's taskbar implementation**, or ExplorerPatcher's reimplemented taskbar, is our custom implementation of the Windows 10 taskbar mostly based on the code present in Windows 11 22H2. It makes the full Windows 10 taskbar on Windows 11 experience available in 25921+ (Windows 11 24H2), with some perks.
 
 ## Perks
 * Snap Groups (respects your settings)
@@ -14,11 +14,108 @@ Coming in the future:
 
 ## Supported Windows versions
 
-* Windows 11 22H2 and 23H2 Release, Release Preview, and Beta (22621, 22631, 22635)
-* Windows 11 22H2 and 23H2 Dev (~~Pre-reboot 25115-25309~~ and post-reboot 23403+)
-  * We don't offer DLLs for the pre-reboot builds.
-* Windows 11 24H2/Canary (25314+)
-  * We only offer DLLs for 25921+.
+<table>
+  <thead>
+    <tr>
+      <th colspan=2>Version</th>
+      <th>Build</th>
+      <th>Channel</th>
+      <th>Support</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan=5>Windows 10</td>
+      <td>2004</td>
+      <td>19041</td>
+      <td rowspan=5>Release<br>Release Preview</td>
+      <td rowspan=5 align=center>➖ ep_taskbar.0.dll<br>Available upon request</td>
+    </tr>
+    <tr>
+      <td>20H2</td>
+      <td>19042</td>
+    </tr>
+    <tr>
+      <td>21H1</td>
+      <td>19043</td>
+    </tr>
+    <tr>
+      <td>21H2</td>
+      <td>19044</td>
+    </tr>
+    <tr>
+      <td>22H2</td>
+      <td>19045</td>
+    </tr>
+    <tr>
+      <td rowspan=15>Windows 11</td>
+      <td>21H2</td>
+      <td>22000</td>
+      <td>Release<br>Release Preview<br>Beta<br>Dev</td>
+      <td align=center>❌ Not supported</td>
+    </tr>
+    <tr>
+      <td rowspan=2>22H2</td>
+      <td>&lt; 22621.1343</td>
+      <td>Release<br>Release Preview<br>Beta</td>
+      <td align=center>❌ Not supported</td>
+    </tr>
+    <tr>
+      <td>22621.1343+</td>
+      <td>Release<br>Release Preview</td>
+      <td rowspan=4 align=center>✅ ep_taskbar.2.dll</td>
+    </tr>
+    <tr>
+      <td rowspan=3>23H2</td>
+      <td>22631</td>
+      <td>Release<br>Release Preview</td>
+    </tr>
+    <tr>
+      <td>22635</td>
+      <td>Beta</td>
+    </tr>
+    <tr>
+      <td>23403-23620</td>
+      <td>Dev</td>
+    </tr>
+    <tr>
+      <td rowspan=3></td>
+      <td>25115-25309</td>
+      <td>Dev</td>
+      <td rowspan=2 align=center>➖ ep_taskbar.3.dll<br>Available upon request</td>
+    </tr>
+    <tr>
+      <td>25314-25915</td>
+      <td rowspan=3>Canary</td>
+    </tr>
+    <tr>
+      <td>25921-26040</td>
+      <td align=center>➖ ep_taskbar.4.dll<br>Available upon request</td>
+    </tr>
+    <tr>
+      <td rowspan=4>24H2</td>
+      <td>26052-26090</td>
+      <td rowspan=6 align=center>✅ ep_taskbar.5.dll</td>
+    </tr>
+    <tr>
+      <td>26100</td>
+      <td>Release<br>Release Preview</td>
+    </tr>
+    <tr>
+      <td>26120</td>
+      <td>Dev</td>
+    </tr>
+    <tr>
+      <td>26200-26257</td>
+      <td>Canary</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>27686-Present</td>
+      <td>Canary</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Confirmed compatible tweak software
 
