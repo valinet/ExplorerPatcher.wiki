@@ -138,10 +138,10 @@ Coming in the future:
 * [Taskbar Scroll Actions](https://windhawk.net/mods/taskbar-scroll-actions)
 * [Taskbar classic context menu](https://windhawk.net/mods/taskbar-classic-menu)
 * [Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)
+* [Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)
 
 ### Planned to be made compatible
 
-* ~~[Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)~~
 * ~~[Taskbar Thumbnail Reorder](https://windhawk.net/mods/taskbar-thumbnail-reorder)~~
 * ~~[Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)~~
 * ~~[Disable Taskbar Thumbnails](https://windhawk.net/mods/taskbar-thumbnails)~~
