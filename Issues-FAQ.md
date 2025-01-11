@@ -18,9 +18,7 @@ If you're on Windows 10, Windows 11 version 21H2, 22H2, or 23H2 and using the st
 is because you enabled "Classic theme mitigations," also known as "Enable advanced mitigations for correct rendering using classic theme," which alters how the taskbar is rendered for use with classic theme. When this option is activated, the system uses different metrics that are meant for use only with classic theme.
 ![1](https://github.com/user-attachments/assets/8cef16ba-1319-4323-b1e6-dfcc78ac7828)
 
-## Disable Classic Mitigations
-
-I just installed ExplorerPatcher, but my taskbar stays the stock Windows 11 taskbar. How to change it to the Windows 10 one?
+## I just installed ExplorerPatcher, but my taskbar stays the stock Windows 11 taskbar. How to change it to the Windows 10 one?
 In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used to default to Windows 10 taskbar, now uses a custom implementation of the taskbar. However due to potential compatibility concerns in the future, we decided not to make this the default. Please enable ExplorerPatcher's taskbar implementation using the following steps:
 
 ![Enable EP Taskbar](https://github.com/user-attachments/assets/bc876d92-a7d8-435a-9941-9167d5aff646)
