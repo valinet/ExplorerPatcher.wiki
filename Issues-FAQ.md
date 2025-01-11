@@ -14,7 +14,9 @@ If possible, please report your issue with complete details (OS version, tweak s
 7+ Taskbar Tweaker taps directly into the memory and code of the Windows 10 taskbar that resides in explorer.exe, not in any other place. 7+ Taskbar Tweaker needs to be updated to support this, however, the author of this program has decided to migrate its tweaks into [Windhawk](https://windhawk.net/) mods. Please use Windhawk and install the relevant supported mods (listed above) to achieve your desired tweaks.
 
 ## My taskbar looks broken!
-If you're on Windows 10, Windows 11 version 21H2, 22H2, or 23H2 and using the stock Windows 10 taskbar, and your taskbar [looks like this](https://github.com/user-attachments/assets/f7491e55-c659-407e-93be-82ce1e88dacb) is because you enabled "Classic theme mitigations," also known as "Enable advanced mitigations for correct rendering using classic theme," which alters how the taskbar is rendered for use with classic theme. When this option is activated, the system uses different metrics that are meant for use only with classic theme.
+If you're on Windows 10, Windows 11 version 21H2, 22H2, or 23H2 and using the stock Windows 10 taskbar, and your taskbar looks like this,
+is because you enabled "Classic theme mitigations," also known as "Enable advanced mitigations for correct rendering using classic theme," which alters how the taskbar is rendered for use with classic theme. When this option is activated, the system uses different metrics that are meant for use only with classic theme.
+![1](https://github.com/user-attachments/assets/8cef16ba-1319-4323-b1e6-dfcc78ac7828)
 
 ## Disable Classic Mitigations
 
