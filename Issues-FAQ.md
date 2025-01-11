@@ -16,7 +16,7 @@ If possible, please report your issue with complete details (OS version, tweak s
 ## My taskbar looks broken!
 If you're on Windows 10, Windows 11 version 21H2, 22H2, or 23H2 and using the stock Windows 10 taskbar, and your taskbar looks like this,
 is because you enabled "Classic theme mitigations," also known as "Enable advanced mitigations for correct rendering using classic theme," which alters how the taskbar is rendered for use with classic theme. When this option is activated, the system uses different metrics that are meant for use only with classic theme.
-![1](https://github.com/user-attachments/assets/8cef16ba-1319-4323-b1e6-dfcc78ac7828)
+![Classic Theme](https://github.com/user-attachments/assets/8cef16ba-1319-4323-b1e6-dfcc78ac7828)
 
 ## I just installed ExplorerPatcher, but my taskbar stays the stock Windows 11 taskbar. How to change it to the Windows 10 one?
 In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used to default to Windows 10 taskbar, now uses a custom implementation of the taskbar. However due to potential compatibility concerns in the future, we decided not to make this the default. Please enable ExplorerPatcher's taskbar implementation using the following steps:
@@ -59,7 +59,7 @@ Microsoft changed the quick actions design on 25951+ which causes the battery fl
 ## The "Windows NT" window switcher (Alt+Tab) style does not work!
 In 24H2, Microsoft removed the legacy Windows NT window switcher so instead of showing the a classic themed menu it displays nothing. Selecting the option in ExplorerPatcher will make it use the stock Windows 11 one.
 
-## The ExplorerPatcher setup gets deleted by windows defender!
+## The ExplorerPatcher setup executable gets deleted by Windows Defender!
 
 > [!CAUTION]
 > <ins>**Microsoft and other major antivirus vendors have flagged ExplorerPatcher as "malware".**</ins> This is likely due to Microsoft's hatred against ExplorerPatcher, not because it contains a virus or such. Flags from Microsoft usually spread to other antivirus vendors.
