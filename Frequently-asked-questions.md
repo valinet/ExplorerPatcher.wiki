@@ -30,20 +30,20 @@ In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used t
 
 ![Add Properties button back](https://github.com/user-attachments/assets/9d8f986a-74e8-4ad7-a2f3-d09b4aba6ead)
 
-## How do i add labels to my Windows 10 taskbar?
+## How do I add labels to my Windows 10 taskbar?
 
 ![Add Taskbar labels](https://github.com/user-attachments/assets/d2f47cc8-e75a-4222-98c9-e48115294e79)
 
 
-## How do i make my Windows 10 taskbar smaller?
+## How do I make my Windows 10 taskbar smaller?
 
 ![Small taskbar](https://github.com/user-attachments/assets/5de68185-c1df-4035-9e72-7e612e34d153)
 
-## How do i remove the the system tray icons and the control center icon?
+## How do I remove the the system tray icons and the control center icon?
 
 ![System Tray Icons](https://github.com/user-attachments/assets/690680d5-76fd-446e-93b8-7edc3204e30c)
 
-## How do i move/resize the Windows 10 taskbar?
+## How do I move/resize the Windows 10 taskbar?
 
 ![Move the taskbar](https://github.com/user-attachments/assets/df47e2ef-b935-4821-ac01-7aa43a6d2479)
 
