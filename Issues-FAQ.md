@@ -5,6 +5,7 @@ We are sorry that our taskbar or ExplorerPatcher is malfunctioning on your Windo
 2. Select "Run new task" at the top bar (on the new Task Manager) or "File" > "Run new task" (on the old Task Manager).
 3. Enter explorer.exe.
 4. While holding Ctrl+Alt+Shift, press Enter and keep holding Ctrl+Alt+Shift until you see the taskbar.
+
 This will start explorer.exe without ExplorerPatcher doing its job, allowing you to take necessary actions such as reverting the Taskbar style to the default one or uninstalling ExplorerPatcher.
 
 If possible, please report your issue with complete details (OS version, tweak software installed, etc.) in the [Issues section](https://github.com/valinet/ExplorerPatcher/issues) and we will get back to you when we have the chance.
