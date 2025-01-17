@@ -52,7 +52,7 @@ Coming in the future:
       <td>21H2</td>
       <td>22000</td>
       <td>Release<br>Release Preview<br>Beta<br>Dev</td>
-      <td align=center>❌ Not supported</td>
+      <td align=center>➖ ep_taskbar.1.dll<br>Available upon request</td>
     </tr>
     <tr>
       <td rowspan=3>22H2</td>
