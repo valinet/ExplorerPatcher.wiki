@@ -60,7 +60,7 @@ In newer builds of 22H2-23H2 and 24H2, Microsoft removed the toggle of 'Windows 
 Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
 
 ## The "Windows NT" window switcher (Alt+Tab) style does not work!
-In 24H2, Microsoft removed the legacy Windows NT window switcher so instead of showing the a classic themed menu it displays nothing. Selecting the option in ExplorerPatcher will make it use the stock Windows 11 one.
+In 24H2, Microsoft removed the legacy Windows NT window switcher so instead of showing the a classic themed menu it displays nothing. Selecting the option in ExplorerPatcher will revert it to the Windows 3.1 behavior (no Window Switcher UI).
 
 ## The ExplorerPatcher setup executable gets deleted by Windows Defender!
 
