@@ -51,10 +51,10 @@ In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used t
 If the Pin to start option does not work it means that Microsoft changed something in the code. This requires an update to ExplorerPatcher to fix it.
 
 ## The Search box disappears when opening the start menu or search!
-Due to how Microsoft changed search in Windows 11. The code that the search box relied on to display correctly isn't there anymore so it doesn't show up when search or the start menu is opened.
+Due to how Microsoft changed search in Windows 11. The code that the search box relied on to display correctly isn't there anymore so it doesn't show up when search or the start menu is opened. The only alternative solution currently is to use the search icon.
 
 ## The Windows 11 Command Bar (classic Address Bar) option does not work!
-In 24H2, Microsoft removed the Windows 11 Command Bar with the classic Address Bar so the option in ExplorerPatcher would just revert back to the default option.
+In newer builds of 22H2-23H2 and 24H2, Microsoft removed the toggle of 'Windows 11 Command Bar with the classic Address Bar' so the option in ExplorerPatcher would just revert back to the 'Windows 11 Command Bar (default)' option.
 
 ## The Windows 10 battery flyout does not open!
 Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. The only alternative solution currently is to use the Windows 7 battery flyout instead.
