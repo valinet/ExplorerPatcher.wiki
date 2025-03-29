@@ -155,7 +155,7 @@ _\* In order for the mod to work with ExplorerPatcher, the "Customize the old ta
 Mods not listed above may not be compatible with ExplorerPatcher's taskbar implementation.
 
 ## Languages
-English (United States), Chinese (Traditional), Japanese, Russian, Spanish (Mexico)
+English (United States), Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish (Mexico), Turkish, Ukrainian
 
 ## ⚠️ Warning - Read thoroughly before using
 
@@ -166,10 +166,8 @@ English (United States), Chinese (Traditional), Japanese, Russian, Spanish (Mexi
   * Languages other than those mentioned above
   * Assigned Access
 * Due to tight integration with `explorer.exe`, a Windows update can break the reimplemented taskbar until a fix is released.
-* Some features may not work as expected or behave differently from the original taskbar. This can be due to human errors that might have happened during the process of reimplementing.
 * Crashes can happen at any time, in any moment, and under any condition. Please be prepared for this.
 * Other taskbar tweaking software other than the ones listed above are not guaranteed to work.
-* In rare cases, `explorer.exe` might run at a higher CPU usage than usual, therefore increasing device temperatures and shortening battery life.
 * If any of the problems become an annoyance, we suggest to immediately switch back to the default taskbar implementation until a fix is released.
 
 If you encounter any issues especially behavioral differences from the original taskbar, [Issue reports in here](https://github.com/valinet/ExplorerPatcher/issues) would be appreciated.
