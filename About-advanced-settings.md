@@ -37,7 +37,7 @@ GDI     GDIp    USER    USERp
 
 This is VERY useful to determine whether the application leaks memory. Basically, all the entries shown should come from controlled and known sources. It is of high importance especially for the application developers.
 
-## Double click the taskbar to toggle auto-hide
+## Double click taskbar to toggle auto-hide
 
 This option is not working as intended and it is subject to being removed in the future. What it should to is toggle the taskbar's auto-hide status when the user double clicks it. At the moment (v41.0), it works like this:
 
