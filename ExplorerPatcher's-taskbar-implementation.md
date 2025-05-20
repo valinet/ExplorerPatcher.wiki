@@ -25,11 +25,49 @@ Coming in the future:
   </thead>
   <tbody>
     <tr>
-      <td rowspan=5>Windows 10</td>
+      <td rowspan=14>Windows 10</td>
+      <td>1507</td>
+      <td>10240</td>
+      <td rowspan=14>Release<br>Release Preview</td>
+      <td rowspan=3 align=center>❌ Not supported</td>
+    </tr>
+    <tr>
+      <td>1511</td>
+      <td>10586</td>
+    </tr>
+    <tr>
+      <td>1607</td>
+      <td>14393</td>
+    </tr>
+    <tr>
+      <td>1703</td>
+      <td>15063</td>
+      <td rowspan=3 align=center>➖ ep_taskbar.0.dll<br>Available upon request<br>⚠️ No EP support, use <a href="https://github.com/Reabstraction/ep_taskbar_loader">ep_taskbar_loader</a> Windhawk mod</td>
+    </tr>
+    <tr>
+      <td>1709</td>
+      <td>16299</td>
+    </tr>
+    <tr>
+      <td>1803</td>
+      <td>17134</td>
+    </tr>
+    <tr>
+      <td>1809</td>
+      <td>17763</td>
+      <td rowspan=8 align=center>➖ ep_taskbar.0.dll<br>Available upon request<br>✅ EP support</td>
+    </tr>
+    <tr>
+      <td>1903</td>
+      <td>18362</td>
+    </tr>
+    <tr>
+      <td>1909</td>
+      <td>18363</td>
+    </tr>
+    <tr>
       <td>2004</td>
       <td>19041</td>
-      <td rowspan=5>Release<br>Release Preview</td>
-      <td rowspan=5 align=center>➖ ep_taskbar.0.dll<br>Available upon request</td>
     </tr>
     <tr>
       <td>20H2</td>
@@ -155,7 +193,7 @@ _\* In order for the mod to work with ExplorerPatcher, the "Customize the old ta
 Mods not listed above may not be compatible with ExplorerPatcher's taskbar implementation.
 
 ## Languages
-English (United States), Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish (Mexico), Turkish, Ukrainian
+English (United States), Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish (Mexico), Spanish (Spain), Turkish, Ukrainian
 
 ## ⚠️ Warning - Read thoroughly before using
 
