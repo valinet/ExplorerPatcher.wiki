@@ -42,7 +42,7 @@ Coming in the future:
     <tr>
       <td>1703</td>
       <td>15063</td>
-      <td rowspan=3 align=center>➖ ep_taskbar.0.dll<br>Available upon request<br>⚠️ No EP support, use <a href="https://github.com/Reabstraction/ep_taskbar_loader">ep_taskbar_loader</a> Windhawk mod</td>
+      <td rowspan=3 align=center>✅ ep_taskbar.0.dll<br>⚠️ No EP support, use <a href="https://github.com/Reabstraction/ep_taskbar_loader">ep_taskbar_loader</a> Windhawk mod</td>
     </tr>
     <tr>
       <td>1709</td>
@@ -55,7 +55,7 @@ Coming in the future:
     <tr>
       <td>1809</td>
       <td>17763</td>
-      <td rowspan=8 align=center>➖ ep_taskbar.0.dll<br>Available upon request<br>✅ EP support</td>
+      <td rowspan=8 align=center>✅ ep_taskbar.0.dll<br>✅ EP support</td>
     </tr>
     <tr>
       <td>1903</td>
