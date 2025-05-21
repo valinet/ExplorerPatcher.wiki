@@ -171,6 +171,7 @@ Coming in the future:
 ### Compatible
 
 * [Taskbar Volume Control](https://windhawk.net/mods/taskbar-volume-control) \*
+  * ⚠️ x64 only. Not compatible on ARM64, will cause Explorer to crashloop.
 * [Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)
 * [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click) \*
 * [Disable grouping on the taskbar](https://windhawk.net/mods/taskbar-grouping)
