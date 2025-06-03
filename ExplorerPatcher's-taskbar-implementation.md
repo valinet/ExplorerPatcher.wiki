@@ -170,26 +170,25 @@ Coming in the future:
 
 ### Compatible
 
-* [Taskbar Volume Control](https://windhawk.net/mods/taskbar-volume-control) \*
+* [Taskbar Volume Control](https://windhawk.net/mods/taskbar-volume-control)
   * ⚠️ x64 only. Not compatible on ARM64, will cause Explorer to crashloop.
 * [Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)
-* [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click) \*
+* [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click)
 * [Disable grouping on the taskbar](https://windhawk.net/mods/taskbar-grouping)
 * [Taskbar Thumbnail Reorder](https://windhawk.net/mods/taskbar-thumbnail-reorder)
 * [Taskbar auto-hide when maximized](https://windhawk.net/mods/taskbar-auto-hide-when-maximized)
-* [Taskbar minimize/restore on scroll](https://windhawk.net/mods/taskbar-button-scroll)
-* [Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)
-* [Primary taskbar on secondary monitor](https://windhawk.net/mods/taskbar-primary-on-secondary-monitor)
+* [Taskbar auto-hide speed](https://windhawk.net/mods/taskbar-auto-hide-speed)
+* [Cycle taskbar buttons with mouse wheel](https://windhawk.net/mods/taskbar-wheel-cycle)
 * [Disable Taskbar Thumbnails](https://windhawk.net/mods/taskbar-thumbnails)
+* [Taskbar minimize/restore on scroll](https://windhawk.net/mods/taskbar-button-scroll)
+* [Primary taskbar on secondary monitor](https://windhawk.net/mods/taskbar-primary-on-secondary-monitor)
+* [Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)
 * [Taskbar Scroll Actions](https://windhawk.net/mods/taskbar-scroll-actions) \*
+* [Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)
 * [Taskbar classic context menu](https://windhawk.net/mods/taskbar-classic-menu)
 * [Taskbar hung windows rearrangement fix](https://windhawk.net/mods/taskbar-hung-rearrangement-fix)
 
 _\* In order for the mod to work with ExplorerPatcher, the "Customize the old taskbar on Windows 11" option must be enabled in the mod settings._
-
-### Planned to be made compatible
-
-* ~~[Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)~~
 
 Mods not listed above may not be compatible with ExplorerPatcher's taskbar implementation.
 
