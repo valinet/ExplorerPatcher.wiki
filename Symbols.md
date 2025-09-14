@@ -26,7 +26,7 @@ For binaries (EXEs, DLLs, CPLs etc) shipped with certain builds of the Windows o
 * stable builds of the operating system (builds serviced during Patch Tuesday of each month, "B" releases)
 * builds shipped via the Dev channel of the Windows Insider Program
 
-Patch Tuesday refers to the first Tuesday of the month, when updates are usually delivered to Windows stable builds. Although usually they are published at the time the build is pushed via Windows Update, sometimes delays happen. There is nothing I can do on my side about this. It's just how Microsoft processes these things. It's usually a matter of maximum a couple of hours before they are finally published.
+Patch Tuesday refers to the second Tuesday of the month, when updates are usually delivered to Windows stable builds. Although usually they are published at the time the build is pushed via Windows Update, sometimes delays happen. There is nothing I can do on my side about this. It's just how Microsoft processes these things. It's usually a matter of maximum a couple of hours before they are finally published.
 
 Symbols are usually NOT made available for the following types of builds:
 * builds shipped via the Beta and Release Preview channel  of the Windows Insider Program
