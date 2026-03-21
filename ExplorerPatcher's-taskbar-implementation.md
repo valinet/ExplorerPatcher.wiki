@@ -7,11 +7,6 @@
 * Windows 11 21H2-early 22H2 style for the tray overflow
 * End Task
 
-Coming in the future:
-
-* Windows 7/8 Taskbar style
-* Windows 7 Start menu
-
 ## Supported Windows versions
 
 <table>
@@ -86,7 +81,7 @@ Coming in the future:
       <td>19045</td>
     </tr>
     <tr>
-      <td rowspan=15>Windows 11</td>
+      <td rowspan=20>Windows 11</td>
       <td>21H2</td>
       <td>22000</td>
       <td>Release<br>Release Preview<br>Beta<br>Dev</td>
@@ -133,7 +128,7 @@ Coming in the future:
     <tr>
       <td rowspan=4>24H2</td>
       <td>26052-26090</td>
-      <td rowspan=6 align=center>✅ ep_taskbar.5.dll</td>
+      <td rowspan=11 align=center>✅ ep_taskbar.5.dll</td>
     </tr>
     <tr>
       <td>26100</td>
@@ -148,8 +143,35 @@ Coming in the future:
       <td>Canary</td>
     </tr>
     <tr>
-      <td></td>
-      <td>27686-Present</td>
+      <td rowspan=2>25H2</td>
+      <td>26200</td>
+      <td>Release<br>Release Preview</td>
+    </tr>
+    <tr>
+      <td>26220</td>
+      <td>Dev</td>
+    </tr>
+    <tr>
+      <td>26H2</td>
+      <td>26300</td>
+      <td>Dev</td>
+    </tr>
+    <tr>
+      <td rowspan=3>26H1</td>
+      <td>27686-27982</td>
+      <td>Canary</td>
+    </tr>
+    <tr>
+      <td>28000</td>
+      <td>Release</td>
+    </tr>
+    <tr>
+      <td>28020</td>
+      <td>Canary</td>
+    </tr>
+    <tr>
+      <td>TBD</td>
+      <td>29531-Present</td>
       <td>Canary</td>
     </tr>
   </tbody>
@@ -171,22 +193,31 @@ Coming in the future:
 ### Compatible
 
 * [Taskbar Volume Control](https://windhawk.net/mods/taskbar-volume-control)
-  * ⚠️ x64 only. Not compatible on ARM64, will cause Explorer to crashloop.
 * [Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization)
+* [Taskbar auto-hide when maximized](https://windhawk.net/mods/taskbar-auto-hide-when-maximized)
 * [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click)
+* [Taskbar auto-hide speed](https://windhawk.net/mods/taskbar-auto-hide-speed)
 * [Disable grouping on the taskbar](https://windhawk.net/mods/taskbar-grouping)
 * [Taskbar Thumbnail Reorder](https://windhawk.net/mods/taskbar-thumbnail-reorder)
-* [Taskbar auto-hide when maximized](https://windhawk.net/mods/taskbar-auto-hide-when-maximized)
-* [Taskbar auto-hide speed](https://windhawk.net/mods/taskbar-auto-hide-speed)
-* [Cycle taskbar buttons with mouse wheel](https://windhawk.net/mods/taskbar-wheel-cycle)
+* [Alt+Tab per monitor](https://windhawk.net/mods/alt-tab-per-monitor)
+* [Click on empty taskbar space](https://windhawk.net/mods/taskbar-empty-space-clicks)
 * [Disable Taskbar Thumbnails](https://windhawk.net/mods/taskbar-thumbnails)
-* [Taskbar minimize/restore on scroll](https://windhawk.net/mods/taskbar-button-scroll)
+* [Alt+Tab window delayer](https://windhawk.net/mods/alt-tab-delayer)
 * [Primary taskbar on secondary monitor](https://windhawk.net/mods/taskbar-primary-on-secondary-monitor)
+* [Cycle taskbar buttons with mouse wheel](https://windhawk.net/mods/taskbar-wheel-cycle)
 * [Cycle through taskbar windows on click](https://windhawk.net/mods/taskbar-left-click-cycle)
-* [Taskbar Scroll Actions](https://windhawk.net/mods/taskbar-scroll-actions) \*
-* [Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)
+* [Taskbar minimize/restore on scroll](https://windhawk.net/mods/taskbar-button-scroll)
+* [Taskbar Auto-Hide Instant Show](https://windhawk.net/mods/taskbar-autohide-instant-show)
+* [Taskbar Scroll Actions](https://windhawk.net/mods/taskbar-scroll-actions)
 * [Taskbar classic context menu](https://windhawk.net/mods/taskbar-classic-menu)
+* [Taskbar keyboard-only auto-hide](https://windhawk.net/mods/taskbar-auto-hide-keyboard-only)
+* [Taskbar auto-hide per monitor](https://windhawk.net/mods/taskbar-auto-hide-per-monitor)
+* [Open pinned items with double click](https://windhawk.net/mods/pinned-items-double-click)
+* [Alt+Tab: Hide ghost windows](https://windhawk.net/mods/alt-tab-hide-ghost-windows)
+* [Hide running indicator for Windows 10](https://windhawk.net/mods/taskbar-hide-running-indicator-w10)
 * [Taskbar hung windows rearrangement fix](https://windhawk.net/mods/taskbar-hung-rearrangement-fix)
+* [Taskbar: no minimize on click](https://windhawk.net/mods/taskbar-no-minimize)
+* [Taskbar Fade](https://windhawk.net/mods/taskbar-fade)
 
 _\* In order for the mod to work with ExplorerPatcher, the "Customize the old taskbar on Windows 11" option must be enabled in the mod settings._
 
@@ -194,6 +225,8 @@ Mods not listed above may not be compatible with ExplorerPatcher's taskbar imple
 
 ## Languages
 English (United States), Chinese (Simplified), Chinese (Traditional), Dutch, French, German, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish (Mexico), Spanish (Spain), Turkish, Ukrainian
+
+Future update: All 43 Windows 11 languages
 
 ## ⚠️ Warning - Read thoroughly before using
 
