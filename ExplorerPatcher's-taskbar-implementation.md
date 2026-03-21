@@ -219,8 +219,6 @@
 * [Taskbar: no minimize on click](https://windhawk.net/mods/taskbar-no-minimize)
 * [Taskbar Fade](https://windhawk.net/mods/taskbar-fade)
 
-_\* In order for the mod to work with ExplorerPatcher, the "Customize the old taskbar on Windows 11" option must be enabled in the mod settings._
-
 Mods not listed above may not be compatible with ExplorerPatcher's taskbar implementation.
 
 ## Languages
