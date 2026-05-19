@@ -11,9 +11,9 @@ The following prerequisites are necessary in order to compile this project:
   * Visual Studio - this is a fully featured IDE; you'll need to check "C/C++ application development role" when installing. If you do not require the full suite, use the package below.
   * Build Tools for Visual Studio - this just installs the compiler, which you'll be able to use from the command line, or from other applications like CMake
 
-  Download either of those [here](http://go.microsoft.com/fwlink/p/?LinkId=840931). The guide assumes you have installed either Visual Studio 2022 or Build Tools for Visual Studio 2022.
+  Download either of those [here](http://go.microsoft.com/fwlink/p/?LinkId=840931). The guide assumes you have installed either Visual Studio 2026 or Build Tools for Visual Studio 2026.
 
-* A recent version of the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) - for development, version 10.0.22621 is used (this may also be offered as an option when installing Visual Studio). The automated infrastructure usually uses the latest SDK available, currently 10.0.22621.
+* A recent version of the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk/) - for development, version 10.0.26100 is used (this may also be offered as an option when installing Visual Studio). The automated infrastructure usually uses the latest SDK available, currently 10.0.26100.
 
 * [CMake](https://cmake.org/) - for easier usage, make sure to have it added to PATH during installation
 
@@ -44,7 +44,7 @@ Steps:
 
    * Double click the `ExplorerPatcher.sln` file to open the solution in Visual Studio. Choose Release and your processor architecture in the toolbar. Press `[Ctrl]`+`[Shift]`+`[B]` or choose "Build" - "Build solution" to compile.
 
-   * Open "x64 Native Tools Command Prompt for VS 2022" or "ARM64 Native Tools Command Prompt for VS 2022" (search that in Start), go to folder containing solution file and type:
+   * Open "x64 Native Tools Command Prompt for VS" or "ARM64 Native Tools Command Prompt for VS" (search that in Start), go to folder containing solution file and type:
 
      * For x64 (Intel, AMD):
 
