@@ -57,7 +57,7 @@ Due to how Microsoft changed search in Windows 11. The code that the search box 
 In newer builds of 22H2-23H2 and 24H2, Microsoft removed the toggle of 'Windows 11 Command Bar with the classic Address Bar' so the option in ExplorerPatcher would just revert back to the 'Windows 11 Command Bar (default)' option.
 
 ## The Windows 10 battery flyout does not open!
-Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. Fixed on 67.0
+Microsoft changed the quick actions design on 25951+ which causes the battery flyout to crash/not open. Fixed on[26100.8457.70.1](https://github.com/valinet/ExplorerPatcher/releases/tag/26100.8457.70.1)
 
 ## The "Windows NT" window switcher (Alt+Tab) style does not work!
 In 24H2, Microsoft removed the legacy Windows NT window switcher so instead of showing the a classic themed menu it displays nothing. Selecting the option in ExplorerPatcher will revert it to the Windows 3.1 behavior (no Window Switcher UI).
