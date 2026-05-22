@@ -22,7 +22,7 @@ is because you enabled "Classic theme mitigations," also known as "Enable advanc
 ![Classic Theme](https://github.com/user-attachments/assets/8cef16ba-1319-4323-b1e6-dfcc78ac7828)
 
 ## I just installed ExplorerPatcher, but my taskbar stays the stock Windows 11 taskbar. How to change it to the Windows 10 one?
-In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used to default to Windows 10 taskbar, now uses a custom implementation of the taskbar. However due to potential compatibility concerns in the future, we decided not to make this the default. Please enable ExplorerPatcher's taskbar implementation using the following steps:
+In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used to default to Windows 10 taskbar, now uses a custom implementation of the taskbar. However due to potential compatibility concerns in the future, we decided not to make this the default option. Please enable ExplorerPatcher's taskbar implementation using the following steps:
 
 ![Enable EP Taskbar](https://github.com/user-attachments/assets/bc876d92-a7d8-435a-9941-9167d5aff646)
 
@@ -34,6 +34,7 @@ In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used t
 
 ![Add Taskbar labels](https://github.com/user-attachments/assets/d2f47cc8-e75a-4222-98c9-e48115294e79)
 
+On newer Windows 11 builds, the options found on the Settings app also work with the re-implemented Taskbar
 
 ## How do I make my Windows 10 taskbar smaller?
 
@@ -51,7 +52,8 @@ In 24H2, Microsoft removed the Windows 10 taskbar. ExplorerPatcher, which used t
 If the Pin to start option does not work it means that Microsoft changed something in the code. This requires an update to ExplorerPatcher to fix it.
 
 ## The Search box disappears when opening the start menu or search!
-Due to how Microsoft changed search in Windows 11. The code that the search box relied on to display correctly isn't there anymore so it doesn't show up when search or the start menu is opened. The only alternative solution currently is to use the search icon.
+Due to how Microsoft changed search in Windows 11. The code that the search box relied on to display correctly isn't there anymore so the search menu will always think that the search box is disabled, causing that the search box disappears when opening the start menu/search menu. 
+The only alternative solution currently is to use the search icon or hide the search icon.
 
 ## The Windows 11 Command Bar (classic Address Bar) option does not work!
 In newer builds of 22H2-23H2 and 24H2, Microsoft removed the toggle of 'Windows 11 Command Bar with the classic Address Bar' so the option in ExplorerPatcher would just revert back to the 'Windows 11 Command Bar (default)' option.
