@@ -37,7 +37,7 @@
     <tr>
       <td>1703</td>
       <td>15063</td>
-      <td rowspan=3 align=center>✅ ep_taskbar.0.dll<br>⚠️ No EP support, use <a href="https://github.com/Reabstraction/ep_taskbar_loader">ep_taskbar_loader</a> Windhawk mod</td>
+      <td rowspan=3 align=center>✅ ep_taskbar.vb.dll<br>⚠️ No EP support, use <a href="https://github.com/Reabstraction/ep_taskbar_loader">ep_taskbar_loader</a> Windhawk mod</td>
     </tr>
     <tr>
       <td>1709</td>
@@ -50,7 +50,7 @@
     <tr>
       <td>1809</td>
       <td>17763</td>
-      <td rowspan=8 align=center>✅ ep_taskbar.0.dll<br>✅ EP support</td>
+      <td rowspan=8 align=center>✅ ep_taskbar.vb.dll<br>✅ EP support</td>
     </tr>
     <tr>
       <td>1903</td>
@@ -85,7 +85,7 @@
       <td>21H2</td>
       <td>22000</td>
       <td>Release<br>Release Preview<br>Beta<br>Dev</td>
-      <td align=center>➖ ep_taskbar.1.dll<br>Available upon request</td>
+      <td align=center>➖ ep_taskbar.co.dll<br>Available upon request</td>
     </tr>
     <tr>
       <td rowspan=3>22H2</td>
@@ -96,7 +96,7 @@
     <tr>
       <td>22621.1343+</td>
       <td>Release<br>Release Preview</td>
-      <td rowspan=4 align=center>✅ ep_taskbar.2.dll</td>
+      <td rowspan=4 align=center>✅ ep_taskbar.ni.dll</td>
     </tr>
     <tr>
       <td>23403-23620</td>
@@ -128,7 +128,7 @@
     <tr>
       <td rowspan=4>24H2</td>
       <td>26052-26090</td>
-      <td rowspan=11 align=center>✅ ep_taskbar.5.dll</td>
+      <td rowspan=11 align=center>✅ ep_taskbar.ge.dll</td>
     </tr>
     <tr>
       <td>26100</td>
